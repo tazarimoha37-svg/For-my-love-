@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عيد حب سعيد ❤️</title>
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin-top: 20%;
+  font-size: 40px;
+  animation: fadeIn 3s ease-in-out;
+}
+
+p {
+  font-size: 20px;
+  animation: fadeIn 4s ease-in-out;
+}
+
+.heart {
+  position: absolute;
+  color: white;
+  font-size: 24px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(100vh);}
+  100% {transform: translateY(-10vh);}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+<body>
+
+<h1>❤️ أحبك بزاف ❤️</h1>
+<p>كل عام ونتي حياتي وقلبي ❤️</p>
+
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
